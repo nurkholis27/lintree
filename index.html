@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Khoolizz | Gaming Links</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background:
+    radial-gradient(circle at top, #24205b, transparent 50%),
+    linear-gradient(135deg, #080817, #11112c, #080817);
+    overflow-x: hidden;
+}
+
+/* GRID BACKGROUND */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image:
+    linear-gradient(rgba(0,255,255,.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,255,.04) 1px, transparent 1px);
+    background-size: 35px 35px;
+    pointer-events: none;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 400px;
+    padding: 35px 25px;
+    text-align: center;
+    background: rgba(15, 15, 40, 0.85);
+    border: 1px solid rgba(0, 238, 255, 0.4);
+    border-radius: 25px;
+    box-shadow: 0 0 35px rgba(0, 225, 255, 0.15);
+    backdrop-filter: blur(15px);
+    position: relative;
+    z-index: 1;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PROFILE */
+.avatar {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #00eaff;
+    padding: 4px;
+    box-shadow: 0 0 25px #00eaff;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 25px;
+    color: #00eaff;
+    text-shadow: 0 0 15px #00eaff;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    color: #aaaacb;
+    font-size: 12px;
+    margin: 10px 0 30px;
+}
+
+.online {
+    color: #00ff9d;
+    font-size: 11px;
+    margin-bottom: 18px;
+}
+
+/* BUTTONS */
+.link-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    padding: 16px;
+    margin: 15px 0;
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+    border-radius: 12px;
+    font-size: 15px;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.sociabuzz {
+    background: linear-gradient(90deg, #7b2cff, #00c8ff);
+    box-shadow: 0 0 15px rgba(123,44,255,.5);
+}
+
+.discord {
+    background: linear-gradient(90deg, #5865F2, #7289ff);
+    box-shadow: 0 0 15px rgba(88,101,242,.5);
+}
+
+.link-btn:hover {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+    box-shadow: 0 0 25px #00eaff;
+}
+
+.link-btn span {
+    font-size: 20px;
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 30px;
+    font-size: 10px;
+    color: #777799;
+    letter-spacing: 2px;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    .container {
+        padding: 30px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- PROFILE PHOTO -->
+    <img
+        class="avatar"
+        src="https://raw.githubusercontent.com/nurkholis27/fotooo/refs/heads/main/IMG_4282.png"
+        alt="Khoolizz Profile"
+    >
+
+    <!-- NAME -->
+    <h1>KHOOLIZZ</h1>
+
+    <p class="subtitle">
+        🎮 GAMER • STREAMER • CONTENT CREATOR
+    </p>
+
+    <p class="online">● ONLINE NOW</p>
+
+    <!-- SOCIABUZZ BUTTON -->
+    <a
+        href="https://sociabuzz.com/kholis_/tribe"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="link-btn sociabuzz"
+    >
+        <span>💜</span>
+        SOCIABUZZ
+    </a>
+
+    <!-- DISCORD BUTTON -->
+    <a
+        href="https://discord.gg/areastore"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="link-btn discord"
+    >
+        <span>🎮</span>
+        JOIN DISCORD
+    </a>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2026 KHOOLIZZ • ALL RIGHTS RESERVED
+    </div>
+
+</div>
+
+</body>
+</html>
